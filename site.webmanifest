@@ -1,0 +1,17 @@
+{
+  "name": "Gautam Sarkar — MRGAUTAMSKR",
+  "short_name": "MRGAUTAMSKR",
+  "description": "Portfolio of Gautam Sarkar — web developer and creative coder from India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080C09",
+  "theme_color": "#080C09",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
